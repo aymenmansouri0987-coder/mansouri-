@@ -1,0 +1,6 @@
+{
+  "name": "PayLink - Instant Payment Links",
+  "description": "Clean payment links landing page with integrated Stripe checkout generator, live interactive checkout simulation, and real-time transaction tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
